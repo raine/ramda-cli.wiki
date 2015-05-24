@@ -1,1 +1,1 @@
-Welcome to the ramda-cli wiki!
+Feel free to contribute to this document with ramda-cli snippets that have helped you.
