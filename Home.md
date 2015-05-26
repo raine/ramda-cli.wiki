@@ -1,5 +1,7 @@
 ## Ramda vs. LiveScript
 
+Ramda functions and corresponding LiveScript idioms and syntax.
+
 | Ramda                        | LiveScript          |
 | ---------------------------- | ------------------- |
 | `nth 0`                      | `(.0)`              |
