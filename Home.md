@@ -1,3 +1,5 @@
+# Ramda vs. LiveScript
+
 | Ramda                     | LiveScript      |
 |---------------------------|-----------------|
 | `add(1)`                  | `(+ 1)`         |
