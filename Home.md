@@ -5,7 +5,7 @@ Ramda functions and corresponding LiveScript idioms and syntax.
 Most are used as predicates for `filter` or with `map`.
 
 | Ramda                        | LiveScript          |
-|------------------------------|---------------------|
+| ---------------------------- | ------------------- |
 | `nth(0)`                     | `(.0)`              |
 | `prop('name')`               | `(.name)`           |
 | `add(1)`                     | `(+ 1)`             |
