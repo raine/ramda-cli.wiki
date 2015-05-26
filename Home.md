@@ -15,7 +15,7 @@
 | `join(',')`                  | `(* ',')`           |
 | `split(',')`                 | `(/ ',')`           |
 | `to-upper`                   | `(.to-upper-case!)` |
-| `compose(g, f)`              | `g << f`, `g . f`   |
+| `compose(g, f)`              | `g << f` or `g . f` |
 | `pipe(f, g)`                 | `f >> g`            |
 | `bind(console.log, console)` | `console~log`       |
 | `range(1, 6)`                | `[1 to 5]`          |
