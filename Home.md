@@ -5,6 +5,7 @@
 | `nth(0)`                  | `(.0)`            |
 | `prop('name')`            | `(.name)`         |
 | `add(1)`                  | `(+ 1)`           |
+| `add(__, '!')`            | `(+ '!')`         |
 | `pipe(length, gt(__, 2))` | `(.length > 2)`   |
 | `isNil`                   | `(~= null)`       |
 | `complement(isNil)`       | `(!~= null)`      |
