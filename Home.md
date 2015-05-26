@@ -1,4 +1,4 @@
-# Ramda vs. LiveScript
+## Ramda vs. LiveScript
 
 | Ramda                     | LiveScript      |
 |---------------------------|-----------------|
