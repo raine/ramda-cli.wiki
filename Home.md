@@ -1,1 +1,4 @@
-Welcome to the ramda-cli wiki!
+| Ramda                     | LiveScript      |
+|---------------------------|-----------------|
+| `add(1)`                  | `(+ 1)`         |
+| `pipe(length, gt(__, 2))` | `(.length > 2)` |
