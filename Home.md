@@ -1,3 +1,9 @@
+## Hello!
+
+Welcome to ramda-cli wiki.
+
+Check out the [Cookbook](https://github.com/raine/ramda-cli/wiki/Cookbook) for real-world examples.
+
 ## Ramda vs. LiveScript
 
 Ramda functions and corresponding LiveScript idioms and syntax.
