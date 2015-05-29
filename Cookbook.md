@@ -19,3 +19,9 @@ curl -s https://raine.github.io/ramda-json-docs/latest.json | \
 | [`apply`](http://ramdajs.com/docs/#apply)                           | `(*... -> a) -> [*] -> a`                                                                               | Function |
 | [`arity`](http://ramdajs.com/docs/#arity)                           | `(Number, (* -> *)) -> (* -> *)`                                                                        | Function |
 | [`assoc`](http://ramdajs.com/docs/#assoc)                           | `String -> a -> {k: v} -> {k: v}`                                                                       | Object   |
+
+#### Merge JSON files into a single object
+
+```sh
+cat *.json | R --slurp merge-all
+```
