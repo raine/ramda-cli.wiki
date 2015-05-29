@@ -1,5 +1,14 @@
 Feel free to contribute to this document with ramda-cli snippets that have helped you.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+## Recipes
+
+- [Create a markdown formatted table of Ramda's functions](#create-a-markdown-formatted-table-of-ramdas-functions)
+- [Merge JSON files into a single object](#merge-json-files-into-a-single-object)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 #### Create a markdown formatted table of Ramda's functions
 
 ```sh
