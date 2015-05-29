@@ -1,6 +1,6 @@
 Welcome to ramda-cli wiki.
 
-Check out the [Cookbook](https://github.com/raine/ramda-cli/wiki/Cookbook) for real-world examples.
+Check out the [Cookbook](https://github.com/raine/ramda-cli/wiki/Cookbook) for examples.
 
 ## Ramda vs. LiveScript
 
