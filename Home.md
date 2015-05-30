@@ -32,3 +32,4 @@ Most are used as predicates for `filter` or with `map`.
 | `merge(a, b)`                | `a <<< b`<sup>[1]</sup> |
 
 1: Not same but reasonably close
+1
