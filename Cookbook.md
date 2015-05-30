@@ -31,3 +31,9 @@ curl -s https://raine.github.io/ramda-json-docs/latest.json | \
 ```sh
 cat *.json | R --slurp merge-all
 ```
+
+#### Unwrap a list of objects into Line Delimited JSON
+
+```sh
+cat data.json | R --unslurp --compact identity
+```
