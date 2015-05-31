@@ -38,3 +38,9 @@ cat *.json | R --slurp merge-all
 ```sh
 cat data.json | R --unslurp --compact identity
 ```
+
+#### Read filenames from stdin as an object of `{filename: body}`
+
+```sh
+find . -name '*.txt' | R -r --slurp 'map -> (it): read-file it' merge-all
+```
