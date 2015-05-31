@@ -7,6 +7,7 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 - [Create a markdown formatted table of Ramda's functions](#create-a-markdown-formatted-table-of-ramdas-functions)
 - [Merge JSON files into a single object](#merge-json-files-into-a-single-object)
 - [Unwrap a list of objects into Line Delimited JSON](#unwrap-a-list-of-objects-into-line-delimited-json)
+- [Read filenames from stdin as an object of `{filename: body}`](#read-filenames-from-stdin-as-an-object-of-filename-body)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
