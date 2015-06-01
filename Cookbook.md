@@ -54,7 +54,7 @@ which is useful for flattening deep structures into a shallow object.
 
 ```sh
 mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
-  R 'map omit <[ _id ]>' 'map require \flat' -o table | less
+  R 'map require \flat' -o table | less
 ```
 
 > Data: http://media.mongodb.org/zips.json
