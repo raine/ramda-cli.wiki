@@ -8,6 +8,7 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 - [Merge JSON files into a single object](#merge-json-files-into-a-single-object)
 - [Unwrap a list of objects into Line Delimited JSON](#unwrap-a-list-of-objects-into-line-delimited-json)
 - [Read filenames from stdin as an object of `{filename: body}`](#read-filenames-from-stdin-as-an-object-of-filename-body)
+- [Inspect MongoDB collection as a table](#inspect-mongodb-collection-as-a-table)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
