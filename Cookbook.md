@@ -14,6 +14,10 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 
 #### Create a markdown formatted table of Ramda's functions
 
+Output from ramda-cli can be piped to
+[markdown-cli-table](https://github.com/raine/markdown-table-cli) to create a
+Markdown formatted table.
+
 ```sh
 npm install -g markdown-table-cli
 curl -s https://raine.github.io/ramda-json-docs/latest.json | \
@@ -49,8 +53,8 @@ find . -name '*.txt' | R -r --slurp 'map -> (it): read-file it' merge-all
 
 #### Inspect MongoDB collection as a table
 
-Install [`flat`](https://www.npmjs.com/package/flat) to `$HOME/node_modules`,
-which is useful for flattening deep structures into a shallow object.
+Install [`flat`](https://www.npmjs.com/package/flat) to `$HOME/node_modules`.
+It's used to flatten deep structures into a shallow object.
 
 ```sh
 mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
