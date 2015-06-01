@@ -61,4 +61,4 @@ mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
 
 The result looks something like this:
 
-<img width="570" height="427" src="https://github.com/raine/ramda-cli/wiki/images/mongoexport.png" />
+<img width="619" height="427" src="https://github.com/raine/ramda-cli/wiki/images/mongoexport.png" />
