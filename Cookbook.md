@@ -45,3 +45,19 @@ cat data.json | R --unslurp --compact identity
 ```sh
 find . -name '*.txt' | R -r --slurp 'map -> (it): read-file it' merge-all
 ```
+
+#### Inspect MongoDB collection as a table
+
+Install [`flat`](https://www.npmjs.com/package/flat) to `$HOME/node_modules`,
+which is useful for flattening deep structures into a shallow object.
+
+```sh
+mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
+  R 'map omit <[ _id ]>' 'map require \flat' -o table | less
+```
+
+> Data: http://media.mongodb.org/zips.json
+
+The result looks something like this:
+
+<img width="570" height="427" src="https://github.com/raine/ramda-cli/wiki/images/mongoexport.png" />
