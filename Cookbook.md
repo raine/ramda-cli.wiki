@@ -26,12 +26,12 @@ curl -s https://raine.github.io/ramda-json-docs/latest.json | \
   | md-table
 ```
 
-| name                                                                | sig                                                                                                     | category |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------- |
-| [`add`](http://ramdajs.com/docs/#add)                               | `Number -> Number -> Number`                                                                            | Math     |
-| [`adjust`](http://ramdajs.com/docs/#adjust)                         | `(a -> a) -> Number -> [a] -> [a]`                                                                      | List     |
-| [`always`](http://ramdajs.com/docs/#always)                         | `a -> (* -> a)`                                                                                         | Function |
-| [`aperture`](http://ramdajs.com/docs/#aperture)                     | `Number -> [a] -> [[a]]`                                                                                | List     |
+| name                                            | sig                                | category |
+| ----------------------------------------------- | ---------------------------------- | -------- |
+| [`add`](http://ramdajs.com/docs/#add)           | `Number -> Number -> Number`       | Math     |
+| [`adjust`](http://ramdajs.com/docs/#adjust)     | `(a -> a) -> Number -> [a] -> [a]` | List     |
+| [`always`](http://ramdajs.com/docs/#always)     | `a -> (* -> a)`                    | Function |
+| [`aperture`](http://ramdajs.com/docs/#aperture) | `Number -> [a] -> [[a]]`           | List     |
 
 #### Merge JSON files into a single object
 
