@@ -71,8 +71,11 @@ The result looks something like this:
 #### Create an `<img>` tag based on `identify` output
 
 ```sh
+$ identify test.png
+test.png PNG 594x472 594x472+0+0 8-bit sRGB 187KB 0.000u 0:00.009
+
 $ img-tag test.png
-<img src="test.png" width="297" height="236">
+<img src="test.png" width="594" height="472">
 ```
 
 ```sh
