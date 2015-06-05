@@ -66,3 +66,30 @@ mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
 The result looks something like this:
 
 <img width="619" height="427" src="https://github.com/raine/ramda-cli/wiki/images/mongoexport.png" />
+
+#### Create an `<img>` tag based on `identify` output
+
+```sh
+$ img-tag test.png
+<img src="test.png" width="297" height="236">
+```
+
+```sh
+#!/usr/bin/env bash
+
+identify "$1" | R -Rr \
+  'match /(^.+?) .+\b(\d+)x(\d+)\b/' \
+  'tail' \
+  'zip-obj [\src, \width, \height]' \
+  'h \img, _' \
+  '.outer-HTML' \
+  'replace "<\/img>", ""'
+```
+
+I use this to create img tags for retina images with dimensions of half the
+size (for GitHub READMEs). For that you have to add this after the `zip-obj`
+line.
+
+```sh
+'f=parse-int >> (/ 2); evolve width: f, height: f' \
+```
