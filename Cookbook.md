@@ -54,12 +54,9 @@ find . -name '*.txt' | R -r --slurp 'map -> (it): read-file it' merge-all
 
 #### Inspect MongoDB collection as a table
 
-Install [`flat`](https://www.npmjs.com/package/flat) to `$HOME/node_modules`.
-It's used to flatten a deep structure into a shallow object.
-
 ```sh
 mongoexport -d test -c zips --jsonArray -q '{state: "NY"}' --sort '{pop: -1}' |\
-  R 'map require \flat' -o table | less
+  R identity -o table | less -F
 ```
 
 > Data: http://media.mongodb.org/zips.json
