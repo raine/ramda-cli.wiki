@@ -94,3 +94,29 @@ line.
 ```sh
 'f=parse-int >> (/ 2); evolve width: f, height: f' \
 ```
+
+#### Get a table of things occurring per minute
+
+By using [`countBy`](http://ramdajs.com/docs/#countBy), we get counts for
+elements of a list according to how many match the supplied function.
+
+In this case, we pass a function that parses a `time` field and formats it to
+`%H %M` with `strftime` module.
+
+```sh
+query-es 'url:catpics' | R -s -o table -c \
+  'count-by -> require("strftime")("%R", new Date it.time)'
+```
+
+```
+┌───────┬────┐
+│ 11:58 │ 10 │
+│ 11:59 │ 26 │
+│ 12:00 │ 32 │
+│ 12:01 │ 96 │
+│ 12:02 │ 80 │
+│ 12:03 │ 44 │
+│ 12:04 │ 46 │
+│ 12:05 │ 66 │
+└───────┴────┘
+```
