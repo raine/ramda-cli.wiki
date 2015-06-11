@@ -125,7 +125,7 @@ query-es 'url:catpics' | R -s -o table -c \
 └───────┴────┘
 ```
 
-## Using ramda-cli with country.json data
+### Using ramda-cli with country.json data
 
 Repository: https://github.com/samayo/country.json
 
