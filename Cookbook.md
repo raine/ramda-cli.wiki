@@ -4,13 +4,13 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Recipes
 
-  - [Create a markdown formatted table of Ramda's functions](#create-a-markdown-formatted-table-of-ramdas-functions)
-  - [Merge JSON files into a single object](#merge-json-files-into-a-single-object)
-  - [Unwrap a list of objects into Line Delimited JSON](#unwrap-a-list-of-objects-into-line-delimited-json)
-  - [Read filenames from stdin as an object of `{filename: body}`](#read-filenames-from-stdin-as-an-object-of-filename-body)
-  - [Inspect MongoDB collection as a table](#inspect-mongodb-collection-as-a-table)
-  - [Create an `<img>` tag based on `identify` output](#create-an-img-tag-based-on-identify-output)
-  - [Get a table of things occurring per minute](#get-a-table-of-things-occurring-per-minute)
+- [Create a markdown formatted table of Ramda's functions](#create-a-markdown-formatted-table-of-ramdas-functions)
+- [Merge JSON files into a single object](#merge-json-files-into-a-single-object)
+- [Unwrap a list of objects into Line Delimited JSON](#unwrap-a-list-of-objects-into-line-delimited-json)
+- [Read filenames from stdin as an object of `{filename: body}`](#read-filenames-from-stdin-as-an-object-of-filename-body)
+- [Inspect MongoDB collection as a table](#inspect-mongodb-collection-as-a-table)
+- [Create an `<img>` tag based on `identify` output](#create-an-img-tag-based-on-identify-output)
+- [Get a table of things occurring per minute](#get-a-table-of-things-occurring-per-minute)
 - [Using ramda-cli with country.json data](#using-ramda-cli-with-countryjson-data)
   - [Merge data from multiple json files](#merge-data-from-multiple-json-files)
   - [Sort by population and format the number with `approximate-number`](#sort-by-population-and-format-the-number-with-approximate-number)
