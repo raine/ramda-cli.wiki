@@ -120,3 +120,64 @@ query-es 'url:catpics' | R -s -o table -c \
 │ 12:05 │ 66 │
 └───────┴────┘
 ```
+
+## Using ramda-cli with country.json data
+
+Repository: https://github.com/samayo/country.json
+
+```sh
+git clone git@github.com:samayo/country.json.git
+```
+
+#### Merge data from multiple json files
+
+```sh
+cat src/country-{population,continent,domain-tld}.json | R --slurp -o table -c \
+  'unnest' \
+  'group-by (.country)' \
+  'map-obj merge-all' \
+  'values'
+```
+
+```
+┌──────────────────────┬────────────┬───────────────┬─────┐
+│ country              │ population │ continent     │ tld │
+├──────────────────────┼────────────┼───────────────┼─────┤
+│ Aruba                │ 103000     │ North America │ .aw │
+│ Afghanistan          │ 22720000   │ Asia          │ .af │
+│ Angola               │ 12878000   │ Africa        │ .ao │
+│ Anguilla             │ 8000       │ North America │ .ai │
+│ Albania              │ 3401200    │ Europe        │ .al │
+│ Andorra              │ 78000      │ Europe        │ .ad │
+│ Netherlands Antilles │ 217000     │ North America │ .an │
+│ United Arab Emirates │ 2441000    │ Asia          │ .ae │
+│ Argentina            │ 37032000   │ South America │ .ar │
+│ Armenia              │ 3520000    │ Asia          │ .am │
+└──────────────────────┴────────────┴───────────────┴─────┘
+```
+
+#### Sort by population and format the number with `approximate-number`
+
+```sh
+cat src/country-population.json | R -o table -c \
+  'sort-by prop \population'
+  'map evolve population: require \approximate-number'
+  'reverse'
+```
+
+```
+┌────────────────────┬────────────┐
+│ country            │ population │
+├────────────────────┼────────────┤
+│ China              │ 1.3b       │
+│ India              │ 1b         │
+│ United States      │ 278m       │
+│ Indonesia          │ 212m       │
+│ Brazil             │ 170m       │
+│ Pakistan           │ 156m       │
+│ Russian Federation │ 147m       │
+│ Bangladesh         │ 129m       │
+│ Japan              │ 127m       │
+│ Nigeria            │ 112m       │
+└────────────────────┴────────────┘
+```
