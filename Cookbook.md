@@ -125,7 +125,7 @@ query-es 'url:catpics' | R -s -o table -c \
 └───────┴────┘
 ```
 
-### Using ramda-cli with country.json data
+#### Using ramda-cli with country.json data
 
 Repository: https://github.com/samayo/country.json
 
@@ -133,7 +133,7 @@ Repository: https://github.com/samayo/country.json
 git clone git@github.com:samayo/country.json.git
 ```
 
-#### Merge data from multiple json files
+##### Merge data from multiple json files
 
 ```sh
 cat src/country-{population,continent,domain-tld}.json | R --slurp -o table -c \
@@ -160,7 +160,7 @@ cat src/country-{population,continent,domain-tld}.json | R --slurp -o table -c \
 └──────────────────────┴────────────┴───────────────┴─────┘
 ```
 
-#### Sort by population and format the number with `approximate-number`
+##### Sort by population and format the number with `approximate-number`
 
 ```sh
 cat src/country-population.json | R -o table -c \
