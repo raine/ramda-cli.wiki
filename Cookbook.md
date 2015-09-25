@@ -14,6 +14,7 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 - [Playing around with country.json data](#playing-around-with-countryjson-data)
   - [Merge data from multiple json files](#merge-data-from-multiple-json-files)
   - [Sort by population and format the number with `approximate-number`](#sort-by-population-and-format-the-number-with-approximate-number)
+- [View a npm module on GitHub](#view-a-npm-module-on-github)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
