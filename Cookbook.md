@@ -186,6 +186,6 @@ cat src/country-population.json | R -o table -c \
 └────────────────────┴────────────┘
 ```
 
-### View a npm module on GitHub
+#### View a npm module on GitHub
 
 https://twitter.com/rane/status/647391424930050048/
