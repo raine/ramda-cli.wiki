@@ -11,7 +11,7 @@ Feel free to contribute to this document with ramda-cli snippets that have helpe
 - [Inspect MongoDB collection as a table](#inspect-mongodb-collection-as-a-table)
 - [Create an `<img>` tag based on `identify` output](#create-an-img-tag-based-on-identify-output)
 - [Get a table of things occurring per minute](#get-a-table-of-things-occurring-per-minute)
-- [Playing around with country.json data](#playing-around-with-countryjson-data)
+- [Playing around with country-data](#playing-around-with-country-data)
   - [Merge data from multiple json files](#merge-data-from-multiple-json-files)
   - [Sort by population and format the number with `approximate-number`](#sort-by-population-and-format-the-number-with-approximate-number)
 - [View a npm module on GitHub](#view-a-npm-module-on-github)
