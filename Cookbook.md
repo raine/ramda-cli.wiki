@@ -126,12 +126,12 @@ query-es 'url:catpics' | R -s -o table -c \
 └───────┴────┘
 ```
 
-#### Playing around with country.json data
+#### Playing around with country-data
 
-Repository: https://github.com/samayo/country.json
+Repository: https://github.com/samayo/country-data
 
 ```sh
-git clone git@github.com:samayo/country.json.git
+git clone git@github.com:samayo/country-data.git
 ```
 
 ##### Merge data from multiple json files
