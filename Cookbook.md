@@ -190,3 +190,32 @@ cat src/country-population.json | R -o table -c \
 #### View a npm module on GitHub
 
 https://twitter.com/rane/status/647391424930050048/
+
+#### Query S3 API and push total object count and size to statsd
+
+```sh
+#!/usr/bin/env bash
+
+# First aws command gets the immediate prefixes under photo/, second the sum
+# of objects' sizes and count for each prefix.
+aws s3api list-objects --bucket my-bucket --prefix photo/ --delimiter '/' |\
+  R --raw-output '.CommonPrefixes' 'pluck \Prefix' 'map split "/"' 'map nth 1' |\
+  xargs -P4 -I % aws s3api list-objects --bucket my-bucket --prefix photo/% \
+    --query '{%: [sum(Contents[].Size), length(Contents[])]}' |\
+  R --raw-output --slurp \
+    merge-all to-pairs \
+    'map -> zip-with ((k,v) -> "#k.#{it.0}:#v|g"), <[ s3_total_size s3_count ]>, it.1' \
+    flatten \
+    "map concat '$statsd__prefix.'" |\
+  xargs -t -n1 ./statsd-client
+```
+
+```
+./statsd-client photos.s3_total_size.BR:125124255|g
+./statsd-client photos.s3_count.BR:5124|g
+./statsd-client photos.s3_total_size.FI:3017284917|g
+./statsd-client photos.s3_count.FI:2451|g
+./statsd-client photos.s3_total_size.DE:91873259|g
+```
+
+
