@@ -110,8 +110,8 @@ In this case, we pass a function that parses a `time` field and formats it to
 `%H %M` with `strftime` module.
 
 ```sh
-query-es 'url:catpics' | R -s -o table -c \
-  'count-by -> require("strftime")("%R", new Date it.time)'
+query-es 'url:catpics' | R --import strftime -s -o table -c \
+  'count-by -> strftime("%R", new Date it.time)'
 ```
 
 ```
@@ -165,9 +165,9 @@ cat src/country-{population,continent,domain-tld}.json | R --slurp -o table -c \
 ##### Sort by population and format the number with `approximate-number`
 
 ```sh
-cat src/country-population.json | R -o table -c \
+cat src/country-population.json | R --import approximate-number -o table -c \
   'sort-by prop \population'
-  'map evolve population: require \approximate-number'
+  'map evolve population: approximate-number'
   'reverse'
 ```
 
